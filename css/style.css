@@ -1,0 +1,157 @@
+.parent{
+            width: 500px;
+            height: 500px;
+            margin: 100px auto;
+            position: relative;
+            animation: flower 10s linear 0s infinite ;
+        }
+        @keyframes flower {
+            0%{
+                transform: rotateZ(0deg);
+            }
+            100%{
+                transform: rotateZ(359deg);
+            }
+            
+        }
+        .parent > div{
+            position: absolute;
+            left: 0px;
+            top: 0px;
+        }
+        .common{
+            width: 250px;
+            height: 250px;
+            border-bottom-left-radius: 250px;
+            border-top-right-radius: 250px;
+            transform-origin: right bottom;
+            opacity: 0.5;
+        }
+        .leaf1{
+            background: orange;
+            transform: rotateZ(0);
+        }
+        .leaf2{
+            background: blue;           
+            transform: rotateZ(11.25deg);
+        }
+        .leaf3{
+            background: purple;           
+            transform: rotateZ(22.50deg);
+        }
+        .leaf4{
+            background: blueviolet;           
+            transform: rotateZ(33.75deg);
+        }
+        .leaf5{
+            background: cornflowerblue;           
+            transform: rotateZ(45deg);
+        }
+        .leaf6{
+            background: darkmagenta;           
+            transform: rotateZ(56.25deg);
+        }
+        .leaf7{
+            background: darkorchid;           
+            transform: rotateZ(67.50deg);
+        }
+        .leaf8{
+            background: darkslateblue;           
+            transform: rotateZ(78.75deg);
+        }
+        .leaf9{
+            background: #9ACD32;           
+            transform: rotateZ(90deg);
+        }
+        .leaf10{
+            background: WhiteSmoke;           
+            transform: rotateZ(101.25deg);
+        }
+        .leaf11{
+            background: Violet;           
+            transform: rotateZ(112.50deg);
+        }
+        .leaf12{
+            background: Turquoise;           
+            transform: rotateZ(123.75deg);
+        }
+        .leaf13{
+            background: Tomato;           
+            transform: rotateZ(135deg);
+        }
+        .leaf14{
+            background: Thistle;           
+            transform: rotateZ(146.25deg);
+        }
+        .leaf15{
+            background: Teal;           
+            transform: rotateZ(157.50deg);
+        }
+        .leaf16{
+            background: Tan;           
+            transform: rotateZ(168.75deg);
+        }
+        .leaf17{
+            background: SteelBlue;           
+            transform: rotateZ(180deg);
+        }
+        .leaf18{
+            background: SpringGreen;           
+            transform: rotateZ(191.25deg);
+        }
+        .leaf19{
+            background: SlateGrey;           
+            transform: rotateZ(202.50deg);
+        }
+        .leaf20{
+            background: SlateBlue;           
+            transform: rotateZ(213.75deg);
+        }
+        .leaf21{
+            background: Tan;           
+            transform: rotateZ(225deg);
+        }
+        .leaf22{
+            background: Tan;           
+            transform: rotateZ(236.25deg);
+        }
+        .leaf23{
+            background: Tan;           
+            transform: rotateZ(247.50deg);
+        }
+        .leaf24{
+            background: Tan;           
+            transform: rotateZ(258.75deg);
+        }
+        .leaf25{
+            background: Tan;           
+            transform: rotateZ(260deg);
+        }
+        .leaf26{
+            background: Tan;           
+            transform: rotateZ(271.25deg);
+        }
+        .leaf27{
+            background: Tan;           
+            transform: rotateZ(282.50eg);
+        }
+        .leaf28{
+            background: Tan;           
+            transform: rotateZ(293.75deg);
+        }
+        .leaf29{
+            background: Tan;           
+            transform: rotateZ(305deg);
+        }
+        .leaf30{
+            background: Tan;           
+            transform: rotateZ(316.25deg);
+        }
+        .leaf31{
+            background: Tan;           
+            transform: rotateZ(327.50deg);
+        }
+        .leaf32{
+            background: Tan;           
+            transform: rotateZ(338.75deg);
+        }
